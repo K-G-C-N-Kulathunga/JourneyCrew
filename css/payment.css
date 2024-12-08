@@ -1,0 +1,177 @@
+*{
+  font-family: 'Poppins', sans-serif;
+  margin:0; padding:0;
+}
+
+body{
+  background-color: #ffffff;
+}
+
+.container {
+  width: 1000px;
+  margin: auto;
+  margin-top: 10px;
+  padding: 20px;
+  text-align: center;
+  height: 900px;
+  background-color: white;
+}
+
+#min{
+  font-size: 15px;
+}
+
+#h2{
+  text-align: left;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  margin-left: 70px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.payment-methods {
+  margin-bottom: 20px;
+  text-align: center;
+
+}
+
+.payment-methods img {
+  width: 200px;
+  height: 150px;
+  cursor: pointer;
+  margin-left: 60px;
+  margin-right: 70px;
+}
+
+.payment-methods img:hover{
+    transform: scale(1.0);
+    filter: brightness(130%);
+}
+
+.payment-details {
+  display: none;
+  height: 400px;
+  text-align: center;
+  padding: 60px;
+
+}
+
+.payment-details h2 {
+  margin-bottom: 60px;
+}
+
+.payment-details form {
+  text-align: center;
+}
+
+.payment-details input {
+  width: 400px;
+  height: 30px;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+
+.payment-details select{
+  margin: auto;
+}
+
+.fName{
+  width: 45%;
+}
+
+
+.select{
+  width: 60px;
+  height: 30px;
+  border: 1px solid #000;
+}
+
+.cvv{
+  width: 30px;
+
+}
+
+.payment-details input.cvv{
+  width: 100px;
+}
+
+.payment-details input.cName{
+  float: left;
+}
+
+.payment-details input.cardNumber{
+  float: left;
+}
+
+.payment-details input.fName{
+  float: left;
+}
+
+.payment-details input.lName{
+  float: right;
+}
+
+.payment-details input.country{
+  float: left;
+}
+
+.payment-details input.city{
+  float: right;
+}
+
+.payment-details img.cvvImage{
+  float: right; 
+  height: 35px;
+  width: 60px;
+}
+
+.payment-details select.selectM{
+  float: right;
+  height: 35px;
+  width: 60px;
+}
+
+.payment-details select.selectY{
+  float: right;
+  height: 35px;
+  width: 60px;
+}
+
+.payment-details input#paypal{
+  width: 877px;
+}
+
+
+.container input#sub2{
+  float: right;
+  cursor: pointer;
+  background: #27ae60;
+  color:#fff;
+  margin-top: 40px;
+  font-size: 17px;
+  border: none;
+  width: 200px;
+  height: 30px;
+  border-radius: 5px;
+}
+
+.container button#sub1:hover{
+  background: #2ecc71;
+}
+
+.container input#sub2:hover{
+  background: #2ecc71;
+}
+
+.payment-details label.edLable{
+  margin-right: 120px;
+}
+
+.payment-details label.cvvLable{
+  margin-right: 140px;
+}
+

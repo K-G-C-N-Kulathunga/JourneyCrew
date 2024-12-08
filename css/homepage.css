@@ -1,0 +1,318 @@
+#banner{
+    height: 500px;
+    background-color: #feeddc;
+    padding-top: 30px;
+    padding-left: 7%;
+    padding-right: 7%;
+}
+.banner_title{
+    width: 40%;
+    padding-top: 70px;
+    font-size: 30px;
+    font-family: Calibri;
+}
+.banner_title_text{
+    color: #8b174e;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: #d12b79;
+}
+
+.search-bar-container{
+	width: 100%;
+	height: 100%;
+    margin-top: 60px;
+	display: flex;
+	justify-content: left;
+}
+.search-bar{
+	width: 80%;
+	height: 50px;
+	padding: 5px;
+	display: flex;
+	flex-direction: row;
+	flex-wrap: nowrap;
+	background: white;
+	border-radius: 50px;
+    box-shadow: 2px 2px 5px rgb(197, 197, 197);
+}
+.search-bar-input-text{
+	width: 100%;
+	background: none;
+}
+.search-bar-input-text-text-field-container input{
+	color: black;
+}
+.search-bar-search-btn{
+	width: 200px;
+	height: 100%;
+	padding-left: 5px;
+    background-color: #fcbf4c;
+    border-radius: 50px;
+    display: flex;
+}
+.search-bar-search-btn:hover{
+    box-shadow: 1px 1px 5px silver;
+    transition-duration: 0.4s;
+}
+.search-bar-search-btn img{
+    margin-top: 8px;
+    margin-left: 5px;
+    width: 30px;
+    height: 30px;
+    float: left;
+}
+.search-bar-search-btn input{
+	width: 100%;
+	height: 100%;
+    background: none;
+	color: #4a4a4a;
+	font-size: 18px;
+}
+.search-bar-search-btn input:hover{
+	background: none;
+}
+
+.banner_img{
+    width: 52%;
+    float: right;
+}
+.banner_img_images{
+    width: 30%;
+    float: left;
+    margin: 1.5%;
+}
+.banner_img_image1{
+    margin-top: 200px;
+}
+.banner_img_image2{
+    margin-top: 100px;
+    margin-bottom: 0px;
+}
+.banner_img_image4{
+    margin-right: 2.5%;
+    float: right;
+}
+.banner_imges{
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 7px 7px 15px grey;
+}
+
+
+
+#desc1{
+    background-color: white;
+    height: 250px;
+    text-align: center;
+    font-family: Calibri;
+    padding-top: 200px;
+}
+.desc1_title{
+    color: #8b174e;
+    font-size: 45px;
+}
+.desc1_text{
+    color: #4a4a4a;
+    font-size: 20px;
+}
+
+
+#Why_book_with_JourneyCrew{
+    background-color: #8b174e;
+    font-family: Calibri;
+    height: 390px;
+    padding-top: 30px;
+    padding-left: 100px;
+    padding-right: 100px;
+    position: relative;
+    
+}
+.Why_book_with_JourneyCrew_title_img{
+    width: 11%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.Why_book_with_JourneyCrew_title{
+    color: white;
+    text-align: center;
+}
+.Why_book_with_JourneyCrew_ad{
+    width: 25%;
+    text-align:center;
+    padding-top: 15px;
+    float: left;
+}
+.Why_book_with_JourneyCrew_ad_img{
+    width: 70px;
+}
+.Why_book_with_JourneyCrew_subtopic{
+    color: #fcbf4c;
+}
+.Why_book_with_JourneyCrew_ad_content{
+    color: white;
+    font-size: 18px;
+}
+
+
+#top_destinations{
+    background-color: white;
+    height: 530px;
+    font-family: Calibri;
+    padding-top: 40px;
+    padding-left: 7%;
+    padding-right: 7%;
+    position: relative;
+}
+.top_destinations_title{
+    text-align: center;
+    font-size: 35px;
+    color: #8b174e;
+    margin-top: 0%;
+}
+.top_destinations_text{
+    text-align: center;
+    font-size: 20px;
+    color: #4a4a4a;
+}
+.top_destinations_ad{
+    width: 18%;
+    height: 149px;
+    background-color: black;
+    text-align: center;
+    margin: 1%;
+    border-radius: 15px;
+    position: relative;
+    box-shadow: 7px 7px 15px grey;
+    float: left;
+    box-sizing: border-box;
+}
+.top_destinations_ad_img{
+    width: 100%;
+    height: 150px;
+    border-radius: 15px;
+    opacity: 0.7;
+    transition: opacity 0.4s, transform 0.4s;
+    overflow: hidden;
+}
+.top_destinations_ad_img:hover{
+    opacity: 1;
+}
+
+.top_destinations_ad_img_text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    text-shadow: 2px 2px 6px black;
+    font-weight: bold;
+    color: white;
+}
+
+
+#desc2{
+    height: 360px;
+    background-color: #1f513f;
+    font-family: Calibri;
+    margin-top: 0%;
+    padding-left: 7%;
+    padding-right: 7%;
+    padding-top: 40px;
+}
+.desc2_text{
+    width: 28%;
+    font-size: 19px;
+    margin-right: 1%;
+    padding-top: 1%;
+    float: left;
+}
+.desc2_title_with{
+    color: #feeddc;
+    float: left;
+}
+.desc2_title_JourneyCrew{
+    color: #ff9412;
+    margin-left: 90px;
+}
+.desc2_smalltext{
+    color: #feeddc;
+}
+.desc2_img{
+    width: 67%;
+    margin-left: 4%;
+    float: left;
+}
+.desc2_img_image{
+    width: 100%;
+}
+
+
+#find_your_perfect_experience{
+    background-color: white;
+    height: 400px;
+    font-family: Calibri;
+    padding-top: 20px;
+    padding-left: 7%;
+    padding-right: 7%;
+
+}
+.find_your_perfect_experience_title{
+    margin-bottom: 5px;
+    text-align: center;
+    color: #8b1759;
+    font-size: 37px;
+    font-weight: bold;
+}
+.find_your_perfect_experience_title_2{
+    font-size: 20px;
+    text-align: center;
+    color: #4a4a4a;
+    margin-bottom: 35px;
+}
+.find_your_perfect_experience_ad{
+    background-color: #ffe6cd;
+    width: 19%;
+    margin: 2%;
+    padding: 7px;
+    font-family: Calibri;
+    font-size: 22px;
+    border-radius: 50px;
+    float: left;
+}
+.find_your_perfect_experience_ad_null{
+    width: 19%;
+    margin: 33px;
+    float: left;
+}
+.find_your_perfect_experience_ad_img{
+    width: 23%;
+    float: left;
+}
+.find_your_perfect_experience_ad_text_1{
+    padding-left: 77px;
+    padding-top: 2px;
+    color: #8b174e;
+}
+.find_your_perfect_experience_ad_text_2{
+    padding-left: 95px;
+    font-weight: bold;
+    color: #d12b79;
+}
+
+
+#free_cancellation{
+    font-family: Calibri;
+    font-size: 19px;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-color: #feeddc;
+}
+.free_cancellation_title{
+    color: #8b174e;
+}
+.free_cancellation_text{
+    color: #4a4a4a;
+    font-size: 20px;
+}

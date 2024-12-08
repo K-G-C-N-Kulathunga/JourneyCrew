@@ -1,0 +1,121 @@
+.footer{
+	width: 100%;
+	background: #2D2D2D;
+	border-top: 1px solid #555555;
+}
+
+.footer-top{
+	padding: 10px;
+}
+
+.footer-top-container{
+	padding-top: 20px;
+	padding-bottom: 20px;
+	display: flex;
+	flex-direction: row;
+	flex-wrap: nowrap;
+	align-items: center;
+}
+
+.footer-logo{
+	padding-left: 10px;
+	padding-right: 10px;
+	display: flex;
+	flex-wrap: nowrap;
+	align-items: center;
+	justify-content: center;
+}
+
+.footer-logo img{
+	padding: 5px;
+	background: white;
+	border-radius: 6px;
+	width: 120px;
+	height: auto;
+}
+
+.footer-nav{
+	padding: 20px;
+}
+
+.footer-nav ul{
+	overflow: hidden;
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+
+.footer-nav ul > li{
+	float: left;
+}
+
+.footer-nav ul > li > a{
+	margin: 0;
+	padding: 0;
+	display: block;
+	text-decoration: none;
+	padding-left: 20px;
+	padding-right: 20px;
+	color: white;
+	font-family: arial;
+	font-size: 14px;
+	text-align: center;
+}
+
+.footer-hr{
+	height: 1px;
+	margin-left: 15px;
+	margin-right: 15px;
+	background: gray;
+}
+
+.footer-follow-link{
+	display: flex;
+	flex-wrap: nowrap;
+	flex-direction: row;
+	align-items: center;
+	padding: 10px;
+}
+
+.footer-follow-link-text{
+	padding: 10px;
+}
+
+.footer-follow-link-text label{
+	font-family: arial;
+	font-weight: bold;
+	font-size: 16px;
+	color: white;
+}
+
+.footer-follow-btn-container{
+	padding-left: 10px;
+	padding-right: 10px;
+}
+
+.footer-follow-btn-container > a{
+	text-decoration: none;
+}
+
+.footer-follow-btn{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.footer-follow-btn i{
+	color: white;
+	font-size: 20px;
+}
+
+.footer-copyright-note{
+	padding: 30px;
+	text-align: center;
+	margin-top: 20px;
+}
+
+.footer-copyright-note label{
+	font-family: verdana;
+	font-size: 12px;
+	color: white;
+}

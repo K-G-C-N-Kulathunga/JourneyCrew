@@ -1,0 +1,65 @@
+.container {
+  width: 90%;
+  height: auto;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.box {
+  width: 100%;
+  height: auto;
+  padding: 10px;
+  float: right;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.packages a {
+  text-decoration: none;
+  text-align: center;
+  width: calc(25% - 20px);
+  margin-bottom: 20px;
+}
+
+.packages img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  position: relative;
+  border-radius: 10px;
+  display: block;
+}
+
+.packages img:hover {
+  transform: scale(1.0);
+  width: 102%;
+  height: auto;
+  filter: brightness(120%);
+}
+
+.packages h2 {
+  margin-top: 10px;
+  color: white;
+  overflow-clip-margin: content-box;
+  overflow: clip;
+}
+
+#p1{
+  text-align: justify;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+#p2{
+  text-align: justify;
+  margin-left: 10px;
+  margin-right: 10px;
+}

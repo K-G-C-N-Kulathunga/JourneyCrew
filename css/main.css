@@ -1,0 +1,116 @@
+body{
+	min-width: 1000px;
+	margin: 0;
+	padding: 0;
+	background: #181818;
+	color: white;
+}
+
+.loader{
+	width: 30px;
+	height: 30px;
+	border: 5px solid white;
+	border-top: 5px solid #0059FF;
+	border-radius: 100%;
+	animation-name: loading;
+	animation-duration: 0.5s;
+	animation-timing-function: linear;
+	animation-iteration-count: infinite;
+}
+
+@keyframes loading{
+	0%{ transform: rotate(0deg); }
+	100%{ transform: rotate(360deg); }
+}
+
+.select{
+	width: auto;
+	height: 40px;
+	outline: none;
+	border: none;
+	background: #ECECEC;
+	border-radius: 8px;
+}
+
+.text-input{
+	position: relative;
+	height: 40px;
+	background: #ECECEC;
+	border: 1px solid silver;
+	border-radius: 8px;
+}
+
+.text-input > div{
+	height: 100%;
+	padding-left: 15px;
+	padding-right: 15px;
+}
+
+.text-input input{
+	margin: 0;
+	padding: 0;
+	width: 100%;
+	height: 100%;
+	background: none;
+	border: none;
+	outline: none;
+}
+
+.round-btn{
+	width: 35px;
+	height: 35px;
+	border-radius: 100%;
+	padding: 5px;
+	background: #5B5B5B;
+	cursor: pointer;
+}
+
+.round-btn:hover{
+	background: #747474;
+}
+
+.btn{
+	width: auto;
+	height: 35px;
+	border: none;
+	padding-left: 10px;
+	padding-right: 10px;
+	background: #002EFF;
+	border-radius: 4px;
+	color: white;
+	font-size: 14px;
+	cursor: pointer;
+}
+
+.btn:hover{
+	background: #2862FE;
+}
+
+.input-text{
+	width: 200px;
+	height: 35px;
+	background: silver;
+	border-radius: 4px;
+}
+
+.input-text-text-field-container{
+	height: 100%;
+	padding-left: 15px;
+	padding-right: 15px;
+}
+
+.input-text-text-field-container input{
+	margin: 0;
+	padding: 0;
+	width: 100%;
+	height: 100%;
+	background: none;
+	border: none;
+	outline: none;
+	font-size: 15px;
+	color: white;
+}
+
+.input-text-text-field-container input::placeholder{
+	color: silver;
+}
